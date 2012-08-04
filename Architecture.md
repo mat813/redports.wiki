@@ -1,6 +1,6 @@
 # Redports Architecture
 
-![https://redports.org/raw-attachment/wiki/Architecture/redports-arch.jpg](https://redports.org/raw-attachment/wiki/Architecture/redports-arch.jpg)
+![http://people.freebsd.org/~decke/redports/redports-arch.jpg](http://people.freebsd.org/~decke/redports/redports-arch.jpg)
 
 ## Repository
 > [Subversion Repository](http://subversion.apache.org/) for users
