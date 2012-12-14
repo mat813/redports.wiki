@@ -25,11 +25,8 @@ For the system we need [ZFS](http://wiki.freebsd.org/ZFS) because of the snapsho
 You also need to install all the required ports listed above.
 
 SSL Certificate Validation:
-For subversion to be able to validate the SSL certificate of svn.redports.org you need to trust the root certificate of StartSSL. That can easily be done by installing ca\_root\_nss and symlinking the place where OpenSSL looks to the ca-root-nss certs.
+For subversion to be able to validate the SSL certificate of svn.redports.org you need to trust the root certificate of StartSSL. That can easily be done by installing security/ca\_root\_nss and enabling ETCSYMLINK options.
 
-```
-ln -s /usr/local/share/certs/ca-root-nss.crt /etc/ssl/cert.pem
-```
 
 Hardware considerations (minimum):
   * CPU: 4 cores or more
